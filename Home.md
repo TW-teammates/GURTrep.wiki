@@ -9,6 +9,6 @@
 |Info type|Description|
 |Concept|Blah-blah-blah|
 
-https://github.com/TW-teammates/GURTrep.git 
+[Shuaguli](https://github.com/TW-teammates/GURTrep.git )
 
 Welcome to the GURTrep wiki!
